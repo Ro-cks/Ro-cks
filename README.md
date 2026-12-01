@@ -34,6 +34,11 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
+### Robotics
+![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
 ### Collaboration & Tools
 ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
@@ -47,6 +52,7 @@
 | [**관상네컷**](https://github.com/Ro-cks/4cut) | 얼굴 특징과 사주 정보로 관상을 분석하는 생성형 AI 서비스 | 백엔드 · AI | Spring Boot, FastAPI, Redis, LLM, RAG |
 | [**CARe**](https://github.com/Ro-cks/CARe-BE-Refactoring) | 블록체인 기반 렌터카 중개 서비스의 분쟁·정산 백엔드 리팩토링 | 팀장 · 백엔드 | Spring Boot, JPA, MySQL |
 | [**한결**](https://github.com/Ro-cks/hangyul) | 요양기관 돌봄 기록을 AI로 정제해 보호자에게 전달하는 서비스 | 인프라 · DevOps | AWS, Docker, Jenkins, NGINX |
+| [**ROS 2 자율주행 시뮬레이터**](https://github.com/Ro-cks/ros2_term_project) | 카메라·LiDAR로 차선을 따라 달리고 정지선·장애물 앞에서 멈추는 자율주행 시뮬레이션 | 팀 · LiDAR/인지 | ROS 2, Gazebo, OpenCV |
 
 ## Awards
 
