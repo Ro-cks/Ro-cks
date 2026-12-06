@@ -50,7 +50,7 @@
 |---|---|---|---|
 | [**자리야**](https://github.com/Ro-cks/zarya) | 개인의 유휴 공간을 활용한 주차장 공유 서비스 | 백엔드 | Spring Batch, Redis, JWT |
 | [**관상네컷**](https://github.com/Ro-cks/4cut) | 얼굴 특징과 사주 정보로 관상을 분석하는 생성형 AI 서비스 | 백엔드 · AI | Spring Boot, FastAPI, Redis, LLM, RAG |
-| [**CARe**](https://github.com/Ro-cks/CARe-BE-Refactoring) | 블록체인 기반 렌터카 중개 서비스의 분쟁·정산 백엔드 리팩토링 | 팀장 · 백엔드 | Spring Boot, JPA, MySQL |
+| [**CARe**](https://github.com/Ro-cks/CARe-BE-Refactoring) | 블록체인 기반 렌터카 중개 서비스의 분쟁·정산 백엔드 리팩토링 | 백엔드 | Spring Boot, JPA, MySQL |
 | [**한결**](https://github.com/Ro-cks/hangyul) | 요양기관 돌봄 기록을 AI로 정제해 보호자에게 전달하는 서비스 | 인프라 · DevOps | AWS, Docker, Jenkins, NGINX |
 | [**ROS 2 자율주행 시뮬레이터**](https://github.com/Ro-cks/ros2_term_project) | 카메라·LiDAR로 차선을 따라 달리고 정지선·장애물 앞에서 멈추는 자율주행 시뮬레이션 | 장애물 인식 | ROS 2, Gazebo, OpenCV |
 
