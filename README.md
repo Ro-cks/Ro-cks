@@ -46,7 +46,7 @@
 
 ## Featured Projects
 
-| 프로젝트 | 소개 | 역할 | 주요 기술 |
+| 프로젝트 | 소개 | 담당 | 주요 기술 |
 |---|---|---|---|
 | [**자리야**](https://github.com/Ro-cks/zarya) | 개인의 유휴 공간을 활용한 주차장 공유 서비스 | 백엔드 | Spring Batch, Redis, JWT |
 | [**관상네컷**](https://github.com/Ro-cks/4cut) | 얼굴 특징과 사주 정보로 관상을 분석하는 생성형 AI 서비스 | 백엔드 · AI | Spring Boot, FastAPI, Redis, LLM, RAG |
