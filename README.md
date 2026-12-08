@@ -8,6 +8,11 @@
 </p>
 <!--Body-->
 
+## 🐢 Now Running: 거북 도사
+> 거북 도사한테 관상과 사주 풀이를 받아 보세요
+
+[![서비스 바로가기](https://img.shields.io/badge/서비스%20바로가기-turtoracle.pages.dev-2E7D32?style=for-the-badge&logo=cloudflare&logoColor=white)](https://turtoracle.pages.dev)
+
 ## Blog
 [![Tech Blog](https://img.shields.io/badge/Tech%20Blog-ro--cks.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://ro-cks.github.io/)
 
