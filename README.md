@@ -10,8 +10,9 @@
 
 ## Now Running
 
-[![서비스 바로가기](https://img.shields.io/badge/서비스%20바로가기-turtoracle.pages.dev-2E7D32?style=for-the-badge&logo=cloudflare&logoColor=white)](https://turtoracle.pages.dev)
-> 🐢 거북 도사한테 관상과 사주 풀이를 받아 보세요
+| [![서비스 바로가기](https://img.shields.io/badge/서비스%20바로가기-turtoracle.pages.dev-2E7D32?style=for-the-badge&logo=cloudflare&logoColor=white)](https://turtoracle.pages.dev) | [![서비스 바로가기](https://img.shields.io/badge/서비스%20바로가기-sobang--pass.expo.app-E8442E?style=for-the-badge&logo=expo&logoColor=white)](https://sobang-pass.expo.app) |
+| :---: | :---: |
+| 🐢 거북 도사한테 관상과 사주 풀이를 받아 보세요 | 🚒 소방공무원 기출문제·개념카드·모의고사로 합격까지 |
 
 ## Blog
 [![Tech Blog](https://img.shields.io/badge/Tech%20Blog-ro--cks.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://ro-cks.github.io/)
